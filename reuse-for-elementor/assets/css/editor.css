@@ -1,0 +1,63 @@
+.elementor-reuse-control {
+	display: grid;
+	gap: 8px;
+}
+
+.elementor-reuse-layout-mount {
+	padding-bottom: 4px;
+	border-bottom: 1px solid #e3e5e8;
+}
+
+.elementor-reuse-heading {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.elementor-reuse-control label {
+	color: #3f444b;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.elementor-reuse-detach {
+	padding: 0;
+	border: 0;
+	background: transparent;
+	color: #8b2aa2;
+	cursor: pointer;
+	font-size: 11px;
+}
+
+.elementor-reuse-field select {
+	appearance: auto;
+	box-sizing: border-box;
+	width: 100%;
+	min-height: 34px;
+	padding: 6px 9px;
+	border: 1px solid #c7cbd1;
+	border-radius: 6px;
+	background: #fff;
+	color: #202226;
+	font-size: 12px;
+}
+
+.elementor-reuse-field select:focus {
+	border-color: #a936c7;
+	box-shadow: 0 0 0 1px #a936c7;
+	outline: 0;
+}
+
+.elementor-reuse-control p {
+	margin: 0;
+	color: #6d7178;
+	font-size: 11px;
+	line-height: 1.4;
+}
+
+.elementor-reuse-control a {
+	width: fit-content;
+	color: #8b2aa2;
+	font-size: 11px;
+	text-decoration: none;
+}
